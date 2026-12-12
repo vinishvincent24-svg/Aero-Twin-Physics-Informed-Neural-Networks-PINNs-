@@ -13,8 +13,10 @@ y = np.linspace(0, 5, 15)
 X, Y = np.meshgrid(x, y)
 
 # 3. Define airflow velocity
-U = np.ones_like(X) * 5
-V = np.zeros_like(Y)
+U = np.ones_like(X) * 6
+V = np.ones_like(Y) * 4
+speed = np.sqrt(U**2 + V**2)
+print("Airflow Speed:", speed[0, 0])
 
 # 4. Create airflow visualization
 plt.figure(figsize=(10, 5))
