@@ -60,6 +60,14 @@ ax.view_init(elev=25, azim=40)
 
 plt.tight_layout()
 plt.savefig("graphs/day19_3d_pressure_airflow.png", dpi=200)
+# Save different viewing angles
+for angle in [0, 45, 90, 135]:
+    ax.view_init(elev=25, azim=angle)
+    plt.savefig(
+        f"graphs/day19_wing_view_{angle}.png",
+        dpi=200
+    )
+
 plt.show()
 
 print("Day 19 visualization saved successfully!")
